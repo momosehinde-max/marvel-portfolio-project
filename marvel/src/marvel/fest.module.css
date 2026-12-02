@@ -1,0 +1,63 @@
+
+.allpag{
+  background-color: blue;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: clamp(12px, 3vw, 24px);
+  padding: clamp(24px, 6vw, 48px) clamp(16px, 5vw, 56px);
+  text-align: center;
+}
+.name{
+  color: yellow;
+  font-family: arial;
+  font-size: clamp(28px, 6vw, 60px);
+  font-weight: 600;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.welcome{
+  color: rgb(215, 215, 210);
+  font-family: arial;
+  font-size: clamp(20px, 5vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: clamp(1px, 1vw, 10px);
+}
+
+.button{
+  width: min(500px, 100%);
+  min-height: clamp(56px, 8vw, 70px);
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-size: clamp(24px, 6vw, 60px);
+  font-weight: 750;
+  letter-spacing: clamp(1px, 1vw, 10px);
+  border-style: none;
+  background-color: yellow;
+  color: black;
+  cursor: pointer;
+}
+
+.button:hover{
+  background-color: rgb(52, 238, 52);
+  border: solid;
+  transform: translateY(-2px);
+}
+
+.button:active{
+  background-color: rgb(220, 222, 220);
+}
+
+.marv{
+  color: yellow;
+  font-family: arial;
+  font-size: clamp(20px, 4vw, 40px);
+  font-weight: 600;
+  letter-spacing: clamp(1px, 0.8vw, 10px);
+  align-self: flex-start;
+}

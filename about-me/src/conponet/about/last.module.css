@@ -1,0 +1,136 @@
+.last {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.expe {
+  min-height: 450px;
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+  padding-left: 30px;
+  padding-bottom: 10px;
+}
+
+.line {
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 3px;
+  padding-top: 0;
+  padding-bottom: 50px;
+  background-color: rgb(66, 66, 249);
+}
+
+.dot {
+  border-radius: 50px;
+  width: 15px;
+  height: 15px;
+  background-color: blue;
+}
+
+.expea {
+  margin-top: 30px;
+  height: 450px;
+  width: calc(100% - 40px);
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  justify-content: start;
+  align-items: start;
+  text-align: start;
+  margin-left: -10px;
+}
+
+.date {
+  font-size: 20px;
+  font-weight: 700;
+  display: block;
+  text-align: start;
+}
+
+.abouta {
+  background-color: #0c0c45;
+  width: 100%;
+  min-height: 470px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  align-items: start;
+  padding-left: 40px;
+}
+
+.helder {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.aboutb {
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 10px;
+  text-align: start;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.imge {
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 829px) {
+  .last {
+    grid-template-columns: 1fr;
+  }
+
+  .expea {
+    width: calc(100% - 80px);
+  }
+}
+
+@media (max-width: 520px) {
+  .last {
+    padding-inline: 12px;
+  }
+
+  .expe {
+    min-height: auto;
+    height: auto;
+    gap: 25px;
+    padding: 20px 10px;
+  }
+
+  .line {
+    height: 390px;
+  }
+
+  .expea {
+    height: auto;
+    width: calc(100% - 48px);
+    gap: 35px;
+  }
+
+  .abouta {
+    min-height: 420px;
+    padding: 20px;
+  }
+
+  .aboutb {
+    font-size: 18px;
+  }
+}

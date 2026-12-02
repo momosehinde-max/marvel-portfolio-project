@@ -1,0 +1,28 @@
+.page {
+  --project-ink: #17152a;
+  --project-muted: #777589;
+  --project-purple: #7b61ff;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 48px 56px 64px;
+  text-align: left;
+}
+
+.eyebrow {
+  color: var(--project-purple);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+@media (max-width: 850px) {
+  .page {
+    padding: 38px 28px 48px;
+  }
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding: 28px 18px 36px;
+  }
+}

@@ -1,0 +1,45 @@
+
+.all {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  box-sizing: border-box;
+  align-content: flex-start;
+  padding: 10px clamp(8px, 3vw, 30px) 30px;
+  gap: clamp(6px, 1.5vw, 12px);
+}
+
+.cad {
+  min-width: 0;
+  min-height: clamp(150px, 28vw, 300px);
+  width: 100%;
+  box-sizing: border-box;
+  border: solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(6px, 1.5vw, 10px);
+  border-radius: 10px;
+  padding: 10px clamp(4px, 1vw, 12px);
+}
+
+.img {
+  width: clamp(36px, 9vw, 80px);
+  padding-top: clamp(4px, 1.5vw, 20px);
+}
+
+.one {
+  max-width: 100%;
+  font-size: clamp(12px, 3vw, 32px);
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.two {
+  width: 100%;
+  font-size: clamp(10px, 1.8vw, 16px);
+  font-weight: 500;
+  text-align: center;
+  overflow-wrap: anywhere;
+}

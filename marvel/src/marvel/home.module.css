@@ -1,0 +1,102 @@
+
+
+
+.namet{
+  background-color: rgb(254, 247, 31);
+  color: #911cff;
+  width: 100%;
+  min-height: 65px;
+  padding: 10px clamp(12px, 4vw, 32px);
+  font-size: clamp(20px, 4vw, 36px);
+  font-weight: 600;
+  font-family: arial;
+  line-height: 1.15;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.home{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 3vw, 30px);
+  padding: clamp(16px, 4vw, 32px);
+}
+
+.dita{
+  background-color: blueviolet;
+  width: min(900px, 100%);
+  margin-inline: auto;
+  border-radius: 30px;
+  padding: clamp(16px, 4vw, 30px);
+  gap: clamp(16px, 4vw, 40px);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.dital{
+  flex: 1 1 0;
+  min-width: 0;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.name{
+  color: yellow;
+  font-size: clamp(20px, 3.5vw, 40px);
+  letter-spacing: clamp(0px, 0.5vw, 5px);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.numb{
+  color: yellow;
+  font-size: clamp(18px, 3.5vw, 40px);
+  letter-spacing: clamp(0px, 0.5vw, 5px);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.span{
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.trash{
+  font-weight: 800;
+  font-size: clamp(24px, 3vw, 32px);
+}
+.trash1{
+  width: clamp(42px, 7vw, 50px);
+  aspect-ratio: 1;
+  background-color: transparent;
+  border: none;
+  color: yellow;
+  cursor: pointer;
+}
+
+.trash1:focus-visible {
+  outline: 2px solid yellow;
+  outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+  .dita {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .span {
+    align-self: flex-end;
+  }
+}
