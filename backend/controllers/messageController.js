@@ -1,11 +1,13 @@
-const db = require('../database');
+const pool = require('../config/postgres');
 
-function get(req, res) {
+async function get(req, res) {
   try {
-    const respo = db.prepare('SELECT * FROM messages').all();
+    const result = await pool.query(
+      'SELECT * FROM messages ORDER BY id DESC'
+    );
 
     res.json({
-      messag: respo
+      messag: result.rows
     });
   } catch (error) {
     res.status(500).json({
@@ -15,20 +17,20 @@ function get(req, res) {
   }
 }
 
-function send(req, res) {
+async function send(req, res) {
   try {
     const { name, email, messages } = req.body;
 
-    const insert = db.prepare(`
-      INSERT INTO messages (name, email, messages)
-      VALUES (?, ?, ?)
-    `);
-
-    const result = insert.run(name, email, messages);
+    const result = await pool.query(
+      `INSERT INTO messages (name, email, messages)
+       VALUES ($1, $2, $3)
+       RETURNING id`,
+      [name, email, messages]
+    );
 
     res.status(201).json({
       message: 'Message sent successfully',
-      id: result.lastInsertRowid
+      id: result.rows[0].id
     });
   } catch (error) {
     res.status(500).json({
@@ -38,17 +40,18 @@ function send(req, res) {
   }
 }
 
-function delet(req, res) {
+async function delet(req, res) {
   try {
     const id = req.params.id;
 
-    const result = db.prepare(
-      'DELETE FROM messages WHERE id = ?'
-    ).run(id);
+    const result = await pool.query(
+      'DELETE FROM messages WHERE id = $1',
+      [id]
+    );
 
     res.status(200).json({
       message: 'Deleted successfully',
-      changes: result.changes
+      changes: result.rowCount
     });
   } catch (error) {
     res.status(500).json({
