@@ -34,7 +34,12 @@ export function Midul() {
       </div>
 
       <div className={style.left}>
-        <img className={style.img} src="img/image1.png" />
+         <img
+            className={style.img}
+            src="/img/image1.webp"
+            alt="My profile picture"
+            loading="lazy"
+           />
       </div>
     </div>
   )

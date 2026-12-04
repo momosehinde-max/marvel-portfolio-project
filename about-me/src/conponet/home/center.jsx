@@ -19,7 +19,13 @@
         </div>
         
         <div className={styles.right}>
-          <img className={styles.img} src='img/image.png' />
+         <img
+            className={styles.img}
+            src="/img/image.webp"
+            alt="My profile picture"
+            loading="eager"
+            fetchPriority="high"
+          />
         </div>
       </div>
   )
